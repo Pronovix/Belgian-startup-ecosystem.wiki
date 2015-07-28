@@ -1,1 +1,2 @@
-Welcome to the Belgian-startup-ecosystem wiki!
+# The Belgian Startup Ecosystem
+
