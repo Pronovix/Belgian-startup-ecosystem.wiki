@@ -8,7 +8,7 @@ Good luck!
 the BootCircle team
 
 ## Banks
-[intro by Kristof]
+
 Without money the world doesn’t turn around. So what would a startup be without financial resources? The following banks have interesting products and services which can help you as a startup and as a person.
 
 BNP Paribas fortis: The market leader in Belgium. BNP offers various packages and financial solutions to private clients and enterprises.
@@ -16,7 +16,7 @@ BNP Paribas fortis: The market leader in Belgium. BNP offers various packages an
 KBC Start it: A network of complex services for startups and startuppers. Beside financing, they can help you validate your idea, and they provide networking opportunities and mentoring as well.
 
 ## Business networks
-[intro by Kristof]
+
 The following business networks have a combined knowledge about their field of expertise. Might be worth to contact them if you’re thinking about starting a company in any of those fields. Getting in contact with them will get you contacts, field research and to-the-point answers to any of your questions.
 
 Agoria: The federation of the Belgian technology industry. It defends the interests of the companies doing business on this field. Their motto “No future without technology” is pretty good news if your startup is ICT related.
@@ -28,7 +28,7 @@ Ghent Web Valley: Puts together web service companies and passionate ICT’ers, 
 IAB Europe: A Europe-wide network of digital businesses protecting and promoting the interests of Europe based online advertising, media, research and analytics industries. The network includes 27 countries from all over Europe.
 
 ## Business schools
-[intro by Kristof]
+
 Thinking about starting your own company but don’t have the knowledge to do so? Or do you want to boost your entrepreneur skills? The following schools provide you with a thoroughly understanding of what it takes to become an entrepreneur.
 
 Solvay Entrepreneurs: The Solvay Entrepreneurs Business School is part of the Free University of Brussels. It focuses mainly on entrepreneurs, but their programmes are not simply about teaching, but about coaching, training and networking as well.
@@ -36,7 +36,7 @@ Solvay Entrepreneurs: The Solvay Entrepreneurs Business School is part of the Fr
 Vlerick Business School: They offer accredited programmes for their applicants where theoretical and practical knowledge are mixed in one useful package.
 
 ## Publications
-[intro by Kristof]
+
 Interested in keeping up-to-date about new developments or companies? And reading about useful tips on how to improve your business?
 
 Hockey Stick Weekly: A weekly dose of inspiration for growing and scaling your technology business through a newsletter.
@@ -46,7 +46,7 @@ Technologium: Keeping you up-to-date about any technological improvements or new
 Trends Top: An online platform for up-to-date company information, that helps you  find others and makes your company visible. It also provides many online tools for analysis and management.
 
 ## Co-working space
-[intro by Kristof]
+
 Everything is much nicer when it can be shared with others. This also includes your working space! When you don’t need a full-time office of yourself (or if you just want to reduce costs), but you do wish to get out of the house to work in a quiet environment or network with other companies, co-working spaces is the ideal solution for you!
 
 Bar d’Office: A network of coworking spaces shattered all across the Flemish part of Belgium. Get inspired and work from one of the professional offices.
@@ -68,7 +68,7 @@ Parkoffice: Flexible coworking space and administrative support in Ghent & Kortr
 Silversquare: A business centre in Brussels that offers flexible services to companies such as registered addresses, virtual and fixed offices and fully equipped meeting rooms.
 
 ## Consultants
-[intro by Kristof]
+
 Starting your own business takes a lot of work and research. Thankfully there are a lot of companies out there who love to share their knowledge with you. You can find help of consultants in almost any area of expertise.
 
 Accenture: One of the world’s largest organizations offers management consulting and technical services. Accenture has four growth platforms for developing knowledge capital and first class capabilities. 
@@ -84,13 +84,13 @@ HP: Well-known multinational information technology corporation. HP consultants 
 Porta Creatio: Porta Creatio provides a business boost through professional and individual counseling by experienced entrepreneurs. The company also offers a 9-month coaching plan and various inspiration events.
 
 ## Financial consultants
-[intro by Kristof]
+
 When you think about expanding, it could be wise to get in contact with a financial consultant.
 
 Participium: A specialist provider of corporate governance, finance and operational management. Participium helps you realize your company’s growth potential.
 
 ## ICT consultants
-[intro by Kristof]
+
 Do you have an idea that is ICT related? Or do you want to build a digital presence for promoting your company? There are a lot of companies available to help you out with any questions you might have.
 
 Combell: A hosting company offering tailored solutions for clients. It helps startups with an extensive, free and one year long hosting service.
@@ -112,14 +112,15 @@ THINK with people: Cronos Group initiative that helps people build a real busine
 Wijs BVBA: Digital agency that truly involves its customers in the working process. Wijs defines a digital strategy for the business that makes future directions clear.
 
 Strategy consultants
-[intro by Kristof]
+
 When you start your own company it’s important to have certain goals. How do you see your business in a few years? How to get there? Having a great strategic plan helps you a lot in reaching those goals. 
 
 Pimento Map: Has a methodology based on the research on tons of businesses. They will evaluate your business model based on their methodology in order to calculate the chances of success.
 
 WFMC: Supports companies to achieve their goals with business consulting, management, startup mentoring and consultancy on various fields.
 
-Student entrepreneurs
+## Student entrepreneurs
+
 Accio: An initiative of Arteveldehogeschool, to support students with an entrepreneurial vision. Accio helps students to get from idea to a valuable startup. Setting up a business takes time, so students get a personal coach assigned to help them keep track of things.
 
 Centrum voor Ondernemen: They advise, facilitate and coach HoGent student-entrepreneurs.
@@ -128,9 +129,8 @@ Durf Ondernemen: The centre of expertise for student entrepreneurship of UGent. 
 
 Student Ghentrepreneur: A place where students, lectors and business partners come together to exchange ideas and knowledge about entrepreneurship, innovation and passion. Each year there’s a boot camp where students can join and get help to develop their idea to a potential startup.
 
+## Management consultants
 
-Management consultants
-[intro by Kristof]
 Handling a business takes a of of time. Don’t get burned out and ask for professional help. A lot of great companies are willing to give you a hand with managing some of your administrative, HR or management tasks. 
 
 ADMB: Active on the social administration and HR area.
@@ -149,8 +149,8 @@ VAP Vlaanderen (Flemish Acceleration Platform): An acceleration platform that pr
 
 Zenito: Zenito helps to set-up all administrative tasks you need to perform for setting up your own company. They also provide services for helping with administrative & HR tasks.
 
-Crowdfunding
-[intro by Kristof]
+## Crowdfunding
+
 Share your idea with potential investors on one of the following websites to receive the needed funds to further develop your idea. Donations are a great help to support creativity and entrepreneurship. Investors through crowdfunding campaigns invest in ideas they like and which they find it’s worth to invest in, so it can also be a great indicator of the possible success your idea will have.
 
 angel.me: A crowdfunding platform that connects the entrepreneurs and investors (“Angels”) to share innovative projects and to realize great ideas.
@@ -164,8 +164,8 @@ CroFun: Financial crowdfunding platform designed to get the financial support yo
 My Micro Invest: MMI is a crowd-investor platform that allows people to invest in startups, innovative companies, while enabling the startups to complete a necessary capital increase.
 
 
-Founder networking
-[intro by Kristof]
+## Founder networking
+
 Ever heard the saying “you are the average of the 5 people you connect with the most”? If you’re confident on reaching your startup goals, make sure you are surrounded with people that lift you higher. Investing in great business relations is one of the most important things in the startup scene. Reaching out to fellow startup/ business owners is a great way to get inspired and feel connected.
 
 Aerey: Community for and by entrepreneurs. Makes strong connections among businesses and supports the community.
@@ -186,8 +186,8 @@ Leuven Startups: Organises events, meetups and other social events aimed at brin
 
 WeStartup: Helps to find investors from the local business network to non-profit companies and builds an entrepreneurial network (from experienced to young entrepreneurs) in order to transfer knowledge. 
 
-Incubators
-[intro by Kristof]
+## Incubators
+
 Businesss incubators provide entrepreneurs with the opportunity to turn their ideas into real companies. Most of them have a thorough programme where you can get coached, advised and helped with, by supporting you in different aspects of making your dream a reality.
 
 Brussels Life Science Incubator: Provides a dynamic environment to boost your innovations in the field of life sciences.
@@ -224,8 +224,8 @@ Unizo: See description above.
 
 WSL: A Walloon incubator for engineering sciences. More than just an incubator, a community of entrepreneurs.
 
-Innovation partners
-[intro by Kristof]
+## Innovation partners
+
 To make sure your company keeps on growing and doesn’t get out-dated. You need to innovate. In order to keep up-to-date about recent developments in your field of expertise, the following initiatives can help you out. 
 
 CETIC: A research centre in the ICT field to support economic development by transferring the results of the latest research about ICT to companies.
@@ -238,12 +238,12 @@ Share: Offers many different support services, such as business plan, prototypin
 
 Sirris: A non-profit organization that helps companies by focusing on their markets and technologies to achieve their goals.
 
-International
+## International
 
 Webmission: A group of Belgian web, tech and mobile entrepreneurs that travel abroad to promote their companies and to networking. Their mission is to increase the companies’ visibility.
 
-Investors
-[intro by Kristof]
+## Investors
+
 In comparison with crowdfunding, these kind of investors usually provide you with the total amount you need for your business. While with crowdfunding it’s mostly various people each investing a small amount of money towards your company. Keep in mind that the Return On Investment is an important deal breaker to convince someone to invest in your company. 
 
 Business Angels Netwerk Vlaanderen: BAN Vlaanderen is a network of entrepreneurs who want to invest in startups and other prosperous companies.
@@ -256,8 +256,8 @@ Qunova: Aims to initiate, develop, deliver and manage projects and businesses in
 
 Smartfin Capital: European private equity fund investing in smart technologies aimed at the financial technological market.
 
-Network of Networks
-[intro by Kristof]
+## Network of Networks
+
 Join in on any of the following networks aimed at helping out fellow entrepreneurs. 
 
 Betagroup: The largest tech community of Belgium. Each month you can present your idea and get instant feedback of this large community.
@@ -265,8 +265,9 @@ Betagroup: The largest tech community of Belgium. Each month you can present you
 Startup Nations: Shares ideas about what is working and what is not in the group members’ respective environments. SN is an organic and nimble network that promotes knowledge sharing and collaboration.
 
 Voka: Flemish network of enterprises. Jong Voka is directed at young entrepreneurs or high potentials.
-Support
-[intro by Kristof]
+
+## Support
+
 Do you need a helping hand with managing things? Don’t hesitate to get in touch with following organisations, they are here to help! 
 
 1819: A telephone information service where startuppers or managers of existing companies can ask practical questions about starting or running a business.
