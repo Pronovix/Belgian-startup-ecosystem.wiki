@@ -228,15 +228,15 @@ Business incubators provide entrepreneurs with the opportunity to turn their ide
 
 To make sure your company keeps on growing and doesn’t get out-dated. You need to innovate. In order to keep up-to-date about recent developments in your field of expertise, the following initiatives can help you out. 
 
-CETIC: A research centre in the ICT field to support economic development by transferring the results of the latest research about ICT to companies.
+[**CETIC**](https://www.cetic.be/): A research centre in the ICT field to support economic development by transferring the results of the latest research about ICT to companies.
 
-Corda Campus: A motivating business community for innovative businesses and startups. CC is the place to be for fruitful partnerships and a fascinating exchange of knowledge and ideas.
+[**Corda Campus**](http://www.cordacampus.com/en): A motivating business community for innovative businesses and startups. CC is the place to be for fruitful partnerships and a fascinating exchange of knowledge and ideas.
 
-iMinds: See above.
+[**iMinds**](http://www.iminds.be/en/start-and-grow-your-business): See above.
 
-Share: Offers many different support services, such as business plan, prototyping and funding for start-ups.
+[**Share**](http://www.shareproject.be/): Offers many different support services, such as business plan, prototyping and funding for start-ups.
 
-Sirris: A non-profit organization that helps companies by focusing on their markets and technologies to achieve their goals.
+[**Sirris**](http://www.sirris.be/): A non-profit organization that helps companies by focusing on their markets and technologies to achieve their goals.
 
 ## International
 
