@@ -71,83 +71,83 @@ Everything is much nicer when it can be shared with others. This also includes y
 
 Starting your own business takes a lot of work and research. Thankfully there are a lot of companies out there who love to share their knowledge with you. You can find help of consultants in almost any area of expertise.
 
-[Accenture](https://www.accenture.com/us-en): One of the world’s largest organizations offers management consulting and technical services. Accenture has four growth platforms for developing knowledge capital and first class capabilities. 
+[**Accenture**](https://www.accenture.com/us-en): One of the world’s largest organizations offers management consulting and technical services. Accenture has four growth platforms for developing knowledge capital and first class capabilities. 
 
-[Congaz](http://www.congaz.be/): Operating in the field of HR, this company assists organizations with managing the people dimension of their business.
+[**Congaz**](http://www.congaz.be/): Operating in the field of HR, this company assists organizations with managing the people dimension of their business.
 
-[Ernst & Young](http://www.ey.com/BE/en/Home): EY provides a wide range of services for entrepreneurs in the field of consulting. The company has an international reach that makes its programs very effective.
+[**Ernst & Young**](http://www.ey.com/BE/en/Home): EY provides a wide range of services for entrepreneurs in the field of consulting. The company has an international reach that makes its programs very effective.
 
-[Grant @Vice](http://www.grantadvice.be/): Advises companies and research institutions in the area of innovation, technology and grants. After an intake interview G@V presents available financial solutions.
+[**Grant @Vice**](http://www.grantadvice.be/): Advises companies and research institutions in the area of innovation, technology and grants. After an intake interview G@V presents available financial solutions.
  
-[HP](http://www.hp.com/country/us/en/uc/welcome.html): Well-known multinational information technology corporation. HP consultants help to solve the most pressing technology challenges which could emerge in a company.
+[**HP**](http://www.hp.com/country/us/en/uc/welcome.html): Well-known multinational information technology corporation. HP consultants help to solve the most pressing technology challenges which could emerge in a company.
 
-[Porta Creatio](http://www.portacreatio.be/): Porta Creatio provides a business boost through professional and individual counseling by experienced entrepreneurs. The company also offers a 9-month coaching plan and various inspiration events.
+[**Porta Creatio**](http://www.portacreatio.be/): Porta Creatio provides a business boost through professional and individual counseling by experienced entrepreneurs. The company also offers a 9-month coaching plan and various inspiration events.
 
 ## Financial consultants
 
 When you think about expanding, it could be wise to get in contact with a financial consultant.
 
-[Participium](http://www.participium.eu/): A specialist provider of corporate governance, finance and operational management. Participium helps you realize your company’s growth potential.
+[**Participium**](http://www.participium.eu/): A specialist provider of corporate governance, finance and operational management. Participium helps you realize your company’s growth potential.
 
 ## ICT consultants
 
 Do you have an idea that is ICT related? Or do you want to build a digital presence for promoting your company? There are a lot of companies available to help you out with any questions you might have.
 
-[Combell](http://www.combell.com/nl): A hosting company offering tailored solutions for clients. It helps startups with an extensive, free and one year long hosting service.
+[**Combell**](http://www.combell.com/nl): A hosting company offering tailored solutions for clients. It helps startups with an extensive, free and one year long hosting service.
 
-[Cronos](http://www.cronos.be/): Provides hi-tech technological (both hardware and software) solutions for companies with ICT related claims. 
+[**Cronos**](http://www.cronos.be/): Provides hi-tech technological (both hardware and software) solutions for companies with ICT related claims. 
 
-[Duval Union](http://www.duvalunion.com/): A network of specialised marketing services agencies and marketing technology start-ups, helping companies and brands to be the disruptor in stead of the disrupted, by putting technology in the heart of marketing.
+[**Duval Union**](http://www.duvalunion.com/): A network of specialised marketing services agencies and marketing technology start-ups, helping companies and brands to be the disruptor in stead of the disrupted, by putting technology in the heart of marketing.
 
-[ETIC Handvest.be](http://www.etic.be/): A code of etics that ICT vendors can join to. It guarantees a certain standard in the services and products that can even generate an economic boost. 
+[**ETIC Handvest.be**](http://www.etic.be/): A code of etics that ICT vendors can join to. It guarantees a certain standard in the services and products that can even generate an economic boost. 
  
-[Little Miss Robot](http://www.littlemissrobot.com/): A product design partner that turns the right products and services from idea into reality.
+[**Little Miss Robot**](http://www.littlemissrobot.com/): A product design partner that turns the right products and services from idea into reality.
 
-[Microsoft](http://www.microsoft.com/belux/lang/langswitch.aspx?fld=belux): One of the world biggest ICT company. As such, it has a huge amount of experience in the field of technology.
+[**Microsoft**](http://www.microsoft.com/belux/lang/langswitch.aspx?fld=belux): One of the world biggest ICT company. As such, it has a huge amount of experience in the field of technology.
 
-[Pronovix](http://pronovix.com/): A Belgian-Hungarian software development and consulting company providing help with idea validation, content strategy, community marketing and digital prototyping.. They are committed to startups and open source software communities.
+[**Pronovix**](http://pronovix.com/): A Belgian-Hungarian software development and consulting company providing help with idea validation, content strategy, community marketing and digital prototyping.. They are committed to startups and open source software communities.
 
-[THINK with people](http://www.thinkwithpeople.be/): Cronos Group initiative that helps people build a real business from an innovative idea. Translating science and digital technology to business.
+[**THINK with people**](http://www.thinkwithpeople.be/): Cronos Group initiative that helps people build a real business from an innovative idea. Translating science and digital technology to business.
 
-[Wijs BVBA](https://wijs.be/en): Digital agency that truly involves its customers in the working process. Wijs defines a digital strategy for the business that makes future directions clear.
+[**Wijs BVBA**](https://wijs.be/en): Digital agency that truly involves its customers in the working process. Wijs defines a digital strategy for the business that makes future directions clear.
 
 ## Strategy consultants
 
 When you start your own company it’s important to have certain goals. How do you see your business in a few years? How to get there? Having a great strategic plan helps you a lot in reaching those goals. 
 
-[Pimento Map](http://www.pimentomap.com/en/): Has a methodology based on the research on tons of businesses. They will evaluate your business model based on their methodology in order to calculate the chances of success.
+[**Pimento Map**](http://www.pimentomap.com/en/): Has a methodology based on the research on tons of businesses. They will evaluate your business model based on their methodology in order to calculate the chances of success.
 
-[WFMC](http://www.wfmc.be/): Supports companies to achieve their goals with business consulting, management, startup mentoring and consultancy on various fields.
+[**WFMC**](http://www.wfmc.be/): Supports companies to achieve their goals with business consulting, management, startup mentoring and consultancy on various fields.
 
 ## Student entrepreneurs
 
-[Accio](http://www.arteveldehogeschool.be/accio-ahs/statuut-student-ondernemer): An initiative of Arteveldehogeschool, to support students with an entrepreneurial vision. Accio helps students to get from idea to a valuable startup. Setting up a business takes time, so students get a personal coach assigned to help them keep track of things.
+[**Accio**](http://www.arteveldehogeschool.be/accio-ahs/statuut-student-ondernemer): An initiative of Arteveldehogeschool, to support students with an entrepreneurial vision. Accio helps students to get from idea to a valuable startup. Setting up a business takes time, so students get a personal coach assigned to help them keep track of things.
 
-[Centrum voor Ondernemen](http://centrum-voor-ondernemen.be/): They advise, facilitate and coach HoGent student-entrepreneurs.
+[**Centrum voor Ondernemen**](http://centrum-voor-ondernemen.be/): They advise, facilitate and coach HoGent student-entrepreneurs.
 
-[Durf Ondernemen](http://www.durfondernemen.be/): The centre of expertise for student entrepreneurship of UGent. They inform, help and advise student-entrepreneurs.
+[**Durf Ondernemen**](http://www.durfondernemen.be/): The centre of expertise for student entrepreneurship of UGent. They inform, help and advise student-entrepreneurs.
 
-[Student Ghentrepreneur](http://www.studentghentrepreneur.be/content/test): A place where students, lectors and business partners come together to exchange ideas and knowledge about entrepreneurship, innovation and passion. Each year there’s a boot camp where students can join and get help to develop their idea to a potential startup.
+[**Student Ghentrepreneur**](http://www.studentghentrepreneur.be/content/test): A place where students, lectors and business partners come together to exchange ideas and knowledge about entrepreneurship, innovation and passion. Each year there’s a boot camp where students can join and get help to develop their idea to a potential startup.
 
 ## Management consultants
 
 Handling a business takes a of of time. Don’t get burned out and ask for professional help. A lot of great companies are willing to give you a hand with managing some of your administrative, HR or management tasks. 
 
-[ADMB](https://www.admb.be/nl): Active on the social administration and HR area.
+[**ADMB**](https://www.admb.be/nl): Active on the social administration and HR area.
 
-[Alumnos](http://www.alumnos.be/): Provides internal coaching and training for companies to increase or maintain an optimal quality level.
+[**Alumnos**](http://www.alumnos.be/): Provides internal coaching and training for companies to increase or maintain an optimal quality level.
 
-[Forte](http://www.forte.eu/en/forte/): Gives management advice for companies in the IT sector. Forte focuses on medium-large and large companies.
+[**Forte**](http://www.forte.eu/en/forte/): Gives management advice for companies in the IT sector. Forte focuses on medium-large and large companies.
 
-[SD Worx](http://www.sdworx.be/nl-be): Offers a complete service in the HR, payroll, fiscal and social department.
+[**SD Worx**](http://www.sdworx.be/nl-be): Offers a complete service in the HR, payroll, fiscal and social department.
 
-[Securex](http://www.securex.be/): An international participant of the HR and social administration area. Securex takes care of the customer’s social status and human resource management.
+[**Securex**](http://www.securex.be/): An international participant of the HR and social administration area. Securex takes care of the customer’s social status and human resource management.
 
-[Unizo](http://www.unizo.be/index.jsp): Unite, inform, advise and give entrepreneurs maximum support for their ambitions to start their own company. Biggest entrepreneur organisations of the Flemish part of Belgium.
+[**Unizo**](http://www.unizo.be/index.jsp): Unite, inform, advise and give entrepreneurs maximum support for their ambitions to start their own company. Biggest entrepreneur organisations of the Flemish part of Belgium.
 
-[VAP Vlaanderen (Flemish Acceleration Platform)](http://www.vapvlaanderen.be/): An acceleration platform that provides a very intensive, 100-day coaching period for startups. The program helps from the very beginning of the business.
+[**VAP Vlaanderen (Flemish Acceleration Platform)**](http://www.vapvlaanderen.be/): An acceleration platform that provides a very intensive, 100-day coaching period for startups. The program helps from the very beginning of the business.
 
-[Zenito](https://www.zenito.be/nl): Zenito helps to set-up all administrative tasks you need to perform for setting up your own company. They also provide services for helping with administrative & HR tasks.
+[**Zenito**](https://www.zenito.be/nl): Zenito helps to set-up all administrative tasks you need to perform for setting up your own company. They also provide services for helping with administrative & HR tasks.
 
 ## Crowdfunding
 
