@@ -7,11 +7,11 @@ You can find the individual organizations sorted by categories such as banks, co
 Good luck!
 the BootCircle team
 
-## Banks
+### Banks
 
 Without money the world doesn’t turn around. So what would a startup be without financial resources? The following banks have interesting products and services which can help you as a startup and as a person.
 
-[BNP Paribas fortis](https://www.bnpparibasfortis.be/portal/Start_BE_F.asp): The market leader in Belgium. BNP offers various packages and financial solutions to private clients and enterprises.
+[**BNP Paribas fortis**](https://www.bnpparibasfortis.be/portal/Start_BE_F.asp): The market leader in Belgium. BNP offers various packages and financial solutions to private clients and enterprises.
 
 [KBC Start it](http://www.startit.be/): A network of complex services for startups and startuppers. Beside financing, they can help you validate your idea, and they provide networking opportunities and mentoring as well.
 
