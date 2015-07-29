@@ -71,17 +71,17 @@ Everything is much nicer when it can be shared with others. This also includes y
 
 Starting your own business takes a lot of work and research. Thankfully there are a lot of companies out there who love to share their knowledge with you. You can find help of consultants in almost any area of expertise.
 
-Accenture: One of the world’s largest organizations offers management consulting and technical services. Accenture has four growth platforms for developing knowledge capital and first class capabilities. 
+[Accenture](https://www.accenture.com/us-en): One of the world’s largest organizations offers management consulting and technical services. Accenture has four growth platforms for developing knowledge capital and first class capabilities. 
 
-Congaz: Operating in the field of HR, this company assists organizations with managing the people dimension of their business.
+[Congaz](http://www.congaz.be/): Operating in the field of HR, this company assists organizations with managing the people dimension of their business.
 
-Ernst & Young: EY provides a wide range of services for entrepreneurs in the field of consulting. The company has an international reach that makes its programs very effective.
+[Ernst & Young](http://www.ey.com/BE/en/Home): EY provides a wide range of services for entrepreneurs in the field of consulting. The company has an international reach that makes its programs very effective.
 
-Grant @Vice: Advises companies and research institutions in the area of innovation, technology and grants. After an intake interview G@V presents available financial solutions.
+[Grant @Vice](http://www.grantadvice.be/): Advises companies and research institutions in the area of innovation, technology and grants. After an intake interview G@V presents available financial solutions.
  
-HP: Well-known multinational information technology corporation. HP consultants help to solve the most pressing technology challenges which could emerge in a company.
+[HP](http://www.hp.com/country/us/en/uc/welcome.html): Well-known multinational information technology corporation. HP consultants help to solve the most pressing technology challenges which could emerge in a company.
 
-Porta Creatio: Porta Creatio provides a business boost through professional and individual counseling by experienced entrepreneurs. The company also offers a 9-month coaching plan and various inspiration events.
+[Porta Creatio](http://www.portacreatio.be/): Porta Creatio provides a business boost through professional and individual counseling by experienced entrepreneurs. The company also offers a 9-month coaching plan and various inspiration events.
 
 ## Financial consultants
 
