@@ -133,21 +133,21 @@ When you start your own company it’s important to have certain goals. How do y
 
 Handling a business takes a of of time. Don’t get burned out and ask for professional help. A lot of great companies are willing to give you a hand with managing some of your administrative, HR or management tasks. 
 
-ADMB: Active on the social administration and HR area.
+[ADMB](https://www.admb.be/nl): Active on the social administration and HR area.
 
-Alumnos: Provides internal coaching and training for companies to increase or maintain an optimal quality level.
+[Alumnos](http://www.alumnos.be/): Provides internal coaching and training for companies to increase or maintain an optimal quality level.
 
-Forte: Gives management advice for companies in the IT sector. Forte focuses on medium-large and large companies.
+[Forte](http://www.forte.eu/en/forte/): Gives management advice for companies in the IT sector. Forte focuses on medium-large and large companies.
 
-SD Worx: Offers a complete service in the HR, payroll, fiscal and social department.
+[SD Worx](http://www.sdworx.be/nl-be): Offers a complete service in the HR, payroll, fiscal and social department.
 
-Securex: An international participant of the HR and social administration area. Securex takes care of the customer’s social status and human resource management.
+[Securex](http://www.securex.be/): An international participant of the HR and social administration area. Securex takes care of the customer’s social status and human resource management.
 
-Unizo: Unite, inform, advise and give entrepreneurs maximum support for their ambitions to start their own company. Biggest entrepreneur organisations of the Flemish part of Belgium.
+[Unizo](http://www.unizo.be/index.jsp): Unite, inform, advise and give entrepreneurs maximum support for their ambitions to start their own company. Biggest entrepreneur organisations of the Flemish part of Belgium.
 
-VAP Vlaanderen (Flemish Acceleration Platform): An acceleration platform that provides a very intensive, 100-day coaching period for startups. The program helps from the very beginning of the business.
+[VAP Vlaanderen (Flemish Acceleration Platform)](http://www.vapvlaanderen.be/): An acceleration platform that provides a very intensive, 100-day coaching period for startups. The program helps from the very beginning of the business.
 
-Zenito: Zenito helps to set-up all administrative tasks you need to perform for setting up your own company. They also provide services for helping with administrative & HR tasks.
+[Zenito](https://www.zenito.be/nl): Zenito helps to set-up all administrative tasks you need to perform for setting up your own company. They also provide services for helping with administrative & HR tasks.
 
 ## Crowdfunding
 
