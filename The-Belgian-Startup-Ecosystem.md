@@ -153,58 +153,58 @@ Handling a business takes a of of time. Don’t get burned out and ask for profe
 
 Share your idea with potential investors on one of the following websites to receive the needed funds to further develop your idea. Donations are a great help to support creativity and entrepreneurship. Investors through crowdfunding campaigns invest in ideas they like and which they find it’s worth to invest in, so it can also be a great indicator of the possible success your idea will have.
 
-[angel.me](https://www.angel.me/): A crowdfunding platform that connects the entrepreneurs and investors (“Angels”) to share innovative projects and to realize great ideas.
+[**angel.me**](https://www.angel.me/): A crowdfunding platform that connects the entrepreneurs and investors (“Angels”) to share innovative projects and to realize great ideas.
 
-[Be Angels](http://www.beangels.eu/nl/): Business support and smart early stage financing.
+[**Be Angels**](http://www.beangels.eu/nl/): Business support and smart early stage financing.
 
-[Bolero](https://bolero-crowdfunding.be/nl): A financial crowdfunding platform designed by KBC. A place where Belgian investors and entrepreneurs can find each other and invest in growth together.
+[**Bolero**](https://bolero-crowdfunding.be/nl): A financial crowdfunding platform designed by KBC. A place where Belgian investors and entrepreneurs can find each other and invest in growth together.
 
-[CroFun](http://www.crofun.be/nl/projects/businessProjects-Startups): Financial crowdfunding platform designed to get the financial support your startup (or other project) needs.
+[**CroFun**](http://www.crofun.be/nl/projects/businessProjects-Startups): Financial crowdfunding platform designed to get the financial support your startup (or other project) needs.
 
-[My Micro Invest](https://www.mymicroinvest.com/en): MMI is a crowd-investor platform that allows people to invest in startups, innovative companies, while enabling the startups to complete a necessary capital increase.
+[**My Micro Invest**](https://www.mymicroinvest.com/en): MMI is a crowd-investor platform that allows people to invest in startups, innovative companies, while enabling the startups to complete a necessary capital increase.
 
 
 ## Founder networking
 
 Ever heard the saying “you are the average of the 5 people you connect with the most”? If you’re confident on reaching your startup goals, make sure you are surrounded with people that lift you higher. Investing in great business relations is one of the most important things in the startup scene. Reaching out to fellow startup/ business owners is a great way to get inspired and feel connected.
 
-[Aerey](http://www.aerey.be/): Community for and by entrepreneurs. Makes strong connections among businesses and supports the community.
+[**Aerey**](http://www.aerey.be/): Community for and by entrepreneurs. Makes strong connections among businesses and supports the community.
 
-[Betagroup](http://betagroup.be/): A non-profit organization that aims to connect entrepreneurs and startups from the tech industry. Provides a platform for startups to make a demo of their products.
+[**Betagroup**](http://betagroup.be/): A non-profit organization that aims to connect entrepreneurs and startups from the tech industry. Provides a platform for startups to make a demo of their products.
 
-[Bizcamp](http://www.bizcamp.be/): A networking and knowledge-sharing event organized by entrepreneurs for entrepreneurs.
+[**Bizcamp**](http://www.bizcamp.be/): A networking and knowledge-sharing event organized by entrepreneurs for entrepreneurs.
 
-[BootCircle](http://www.meetup.com/BootCircle-Growing-our-startups-together/): A peer to peer meetup for bootstrapping entrepreneurs with monthly meetups in Ghent and Leuven (Brussels and Antwerp coming soon). A great place to get feedback and advise about your startup.
+[**BootCircle**](http://www.meetup.com/BootCircle-Growing-our-startups-together/): A peer to peer meetup for bootstrapping entrepreneurs with monthly meetups in Ghent and Leuven (Brussels and Antwerp coming soon). A great place to get feedback and advise about your startup.
 
-[Bryo](http://www.bryo.be/en/home): Offers many different methods of assistance for startups or pre-starter projects, such as meetings, scanning, assistance of “role models” etc.
+[**Bryo**](http://www.bryo.be/en/home): Offers many different methods of assistance for startups or pre-starter projects, such as meetings, scanning, assistance of “role models” etc.
 
-[Finance for Startups (Brussels)](http://www.meetup.com/Finance-for-Startups/): The purpose of this group is to spread some basic financial concept to startups.
+[**Finance for Startups (Brussels)**](http://www.meetup.com/Finance-for-Startups/): The purpose of this group is to spread some basic financial concept to startups.
 
-[Growth Hacking Belgium](http://www.meetup.com/growth-hacking-belgium): A meetup organised in several big cities all over Belgium. Growth hacking is about using tools to boost your marketing efforts. During these events people can discuss and advise each other on which tools work and which don’t.
+[**Growth Hacking Belgium**](http://www.meetup.com/growth-hacking-belgium): A meetup organised in several big cities all over Belgium. Growth hacking is about using tools to boost your marketing efforts. During these events people can discuss and advise each other on which tools work and which don’t.
 
-[Leuven Startups](http://www.meetup.com/LeuvenStartups/): Organises events, meetups and other social events aimed at bringing the Leuven startup-scene together. 
+[**Leuven Startups**](http://www.meetup.com/LeuvenStartups/): Organises events, meetups and other social events aimed at bringing the Leuven startup-scene together. 
 
-[WeStartup](http://www.westartup.eu/): Helps to find investors from the local business network to non-profit companies and builds an entrepreneurial network (from experienced to young entrepreneurs) in order to transfer knowledge. 
+[**WeStartup**](http://www.westartup.eu/): Helps to find investors from the local business network to non-profit companies and builds an entrepreneurial network (from experienced to young entrepreneurs) in order to transfer knowledge. 
 
 ## Incubators
 
 Business incubators provide entrepreneurs with the opportunity to turn their ideas into real companies. Most of them have a thorough programme where you can get coached, advised and helped with, by supporting you in different aspects of making your dream a reality.
 
-[Brussels Life Science Incubator](http://www.blsincubator.com/en): Provides a dynamic environment to boost your innovations in the field of life sciences.
+[**Brussels Life Science Incubator**](http://www.blsincubator.com/en): Provides a dynamic environment to boost your innovations in the field of life sciences.
 
-[Bryo](http://www.bryo.be/nl/home): An initiative which aims at young persons between the age of 18 and 36 with an entrepreneurial mindset and high potential. They offer a 3 year support for participants who get selected.
+[**Bryo**](http://www.bryo.be/nl/home): An initiative which aims at young persons between the age of 18 and 36 with an entrepreneurial mindset and high potential. They offer a 3 year support for participants who get selected.
 
-[Founder Institute](http://www.fi.co/): the world’s largest entrepreneur training & startup launch program.
+[**Founder Institute**](http://www.fi.co/): the world’s largest entrepreneur training & startup launch program.
 
-[ICAB](http://www.icabrussel.be/): Offers many services to help start a business, such as accommodation, infrastructure, entrepreneurial environment and variable strategic solutions.
+[**ICAB**](http://www.icabrussel.be/): Offers many services to help start a business, such as accommodation, infrastructure, entrepreneurial environment and variable strategic solutions.
 
-[iCUBES](http://www.icubes.be/?setlang=en): ICT incubator that provides full-service facility and inspiring business environment to startups. 
+[**iCUBES**](http://www.icubes.be/?setlang=en): ICT incubator that provides full-service facility and inspiring business environment to startups. 
 
-[Idealabs](http://telenetkickstart.be/): Ideas are important, but they are worthless without execution. Telenet Idealabs provides opportunity to turn ideas into real companies.
+[**Idealabs**](http://telenetkickstart.be/): Ideas are important, but they are worthless without execution. Telenet Idealabs provides opportunity to turn ideas into real companies.
 
-[iMinds](http://www.iminds.be/en/start-and-grow-your-business): IMinds’ incubation and entrepreneurship programs connect entrepreneurs and researchers, enabling them to join forces and achieve stronger market potential. It’s an independent institute founded by the Flemish government.
+[**iMinds**](http://www.iminds.be/en/start-and-grow-your-business): IMinds’ incubation and entrepreneurship programs connect entrepreneurs and researchers, enabling them to join forces and achieve stronger market potential. It’s an independent institute founded by the Flemish government.
 
-[Incubaid](http://www.incubaid.com/): A technology incubator that helps its members grow into successful companies.
+[**Incubaid**](http://www.incubaid.com/): A technology incubator that helps its members grow into successful companies.
 
 [inQube](http://www.inqube.eu/): European female digital incubator located in Brussels as an initiative of the Digital Leadership Institute.
 
