@@ -246,61 +246,61 @@ To make sure your company keeps on growing and doesn’t get out-dated. You need
 
 In comparison with crowdfunding, these kind of investors usually provide you with the total amount you need for your business. While with crowdfunding it’s mostly various people each investing a small amount of money towards your company. Keep in mind that the Return On Investment is an important deal breaker to convince someone to invest in your company. 
 
-Business Angels Netwerk Vlaanderen: BAN Vlaanderen is a network of entrepreneurs who want to invest in startups and other prosperous companies.
+[**Business Angels Netwerk Vlaanderen**](http://www.ban.be/Home/1731/BanVlaanderen): BAN Vlaanderen is a network of entrepreneurs who want to invest in startups and other prosperous companies.
 
-Europe Unlimited: Provides critical business resources to innovative technology entrepreneurs, corporations, investors and researchers, allowing them to successfully build and maintain a healthy economy.
+[**Europe Unlimited**](http://www.e-unlimited.com/home/home-public.aspx): Provides critical business resources to innovative technology entrepreneurs, corporations, investors and researchers, allowing them to successfully build and maintain a healthy economy.
 
-Gimv: The company's mission is to enter into temporary partnership, on the basis of selected strategic investment platforms, with entrepreneurial and innovative companies having strong growth potential, with the objective of supporting their growth into market leaders.
+[**Gimv**](http://www.gimv.com/en): The company's mission is to enter into temporary partnership, on the basis of selected strategic investment platforms, with entrepreneurial and innovative companies having strong growth potential, with the objective of supporting their growth into market leaders.
 
-Qunova: Aims to initiate, develop, deliver and manage projects and businesses in innovative ways by bringing together creative people with significant experience in different areas.
+[**Qunova**](http://www.qunova.eu/): Aims to initiate, develop, deliver and manage projects and businesses in innovative ways by bringing together creative people with significant experience in different areas.
 
-Smartfin Capital: European private equity fund investing in smart technologies aimed at the financial technological market.
+[**Smartfin Capital**](http://smartfincapital.com/): European private equity fund investing in smart technologies aimed at the financial technological market.
 
 ## Network of Networks
 
 Join in on any of the following networks aimed at helping out fellow entrepreneurs. 
 
-Betagroup: The largest tech community of Belgium. Each month you can present your idea and get instant feedback of this large community.
+[**Betagroup**](http://betagroup.be/): The largest tech community of Belgium. Each month you can present your idea and get instant feedback of this large community.
 
-Startup Nations: Shares ideas about what is working and what is not in the group members’ respective environments. SN is an organic and nimble network that promotes knowledge sharing and collaboration.
+[**Startup Nations**](http://www.startupnations.org/): Shares ideas about what is working and what is not in the group members’ respective environments. SN is an organic and nimble network that promotes knowledge sharing and collaboration.
 
-Voka: Flemish network of enterprises. Jong Voka is directed at young entrepreneurs or high potentials.
+[**Voka**](http://www.voka.be/): Flemish network of enterprises. Jong Voka is directed at young entrepreneurs or high potentials.
 
 ## Support
 
 Do you need a helping hand with managing things? Don’t hesitate to get in touch with following organisations, they are here to help! 
 
-1819: A telephone information service where startuppers or managers of existing companies can ask practical questions about starting or running a business.
+[**1819**](http://www.1819.be/fr): A telephone information service where startuppers or managers of existing companies can ask practical questions about starting or running a business.
 
-Agence du Numerique (ex-AWT): The ICT platform of Wallonia, set up by the Walloon Government.
+[**Agence du Numerique (ex-AWT)**](http://www.awt.be/): The ICT platform of Wallonia, set up by the Walloon Government.
 
-Agentschap Ondernemen: Helps startuppers set up a business in Flanders by providing the information they are looking for on various fields of business.
+[**Agentschap Ondernemen**](http://www.agentschapondernemen.be/): Helps startuppers set up a business in Flanders by providing the information they are looking for on various fields of business.
 
-City Antwerp: Supports entrepreneurs who want to start their own business. The city also gives customized advice for the customers.
+[**City Antwerp**](https://www.antwerpen.be/nl/home): Supports entrepreneurs who want to start their own business. The city also gives customized advice for the customers.
 
-Flanders Investment & Trade: Promotes international enterprise in Flanders. They assist, support and stimulate companies in international business. Flanders Investment & Trade offers tailored advice and guidance.
+[**Flanders Investment & Trade**](http://www.flandersinvestmentandtrade.com/language_selection?destination=site/landing.nsf/EN): Promotes international enterprise in Flanders. They assist, support and stimulate companies in international business. Flanders Investment & Trade offers tailored advice and guidance.
 
-Green Bridge: A sustainable breeding ground for technical businesses, initiated by the University of Ghent.
+[**Green Bridge**](http://www.greenbridge.be/): A sustainable breeding ground for technical businesses, initiated by the University of Ghent.
 
-Impulse Brussels: Created in 2003 by the Government of the Brussels-Capital region, the Brussels Enterprise Agency (BEA) has rapidly become the leading partner for any starting or experienced entrepreneur in the Brussels-Capital region. In 2013, BEA was rebaptised as impulse.brussels. It provides support and information to Brussels enterprises.
+[**Impulse Brussels**](http://www.abe-bao.be/): Created in 2003 by the Government of the Brussels-Capital region, the Brussels Enterprise Agency (BEA) has rapidly become the leading partner for any starting or experienced entrepreneur in the Brussels-Capital region. In 2013, BEA was rebaptised as impulse.brussels. It provides support and information to Brussels enterprises.
 
-Incorporated Angels: A place where you can share your idea or business plan to have intelligence angels to build the business for you. Don’t let good ideas go to waste!
+[**Incorporated Angels**](http://www.incorporatedangels.com/): A place where you can share your idea or business plan to have intelligence angels to build the business for you. Don’t let good ideas go to waste!
 
-Innotek- Bedrijven Creëren Bedrijven: Supports and assists new business initiatives and offers flexible office and laboratory space to startups. Through these activities, Innotek aims to contribute to the creation of additional employment in Flanders.
+[**Innotek- Bedrijven Creëren Bedrijven**](http://www.innotek.be/en): Supports and assists new business initiatives and offers flexible office and laboratory space to startups. Through these activities, Innotek aims to contribute to the creation of additional employment in Flanders.
 
-Leaders in Security (LSEC): An international IT - & Information Security cluster, a non-profit organization that promotes Information Security and expertise in Europe. Founded by the University of Leuven, supported by European Commission.
+[**Leaders in Security (LSEC)**](https://www.leadersinsecurity.org/): An international IT - & Information Security cluster, a non-profit organization that promotes Information Security and expertise in Europe. Founded by the University of Leuven, supported by European Commission.
 
-Microsoft Innovation Center Belgium: A non-profit organization based in Mons, resulting from a partnership between the public (Wallonia) and private (Microsoft, HP and VOO) sectors, which aims to encourage the development of Walloon IT companies.
+[**Microsoft Innovation Center Belgium**](http://www.mic-belgique.be/): A non-profit organization based in Mons, resulting from a partnership between the public (Wallonia) and private (Microsoft, HP and VOO) sectors, which aims to encourage the development of Walloon IT companies.
 
-Pulse Foundation: A private initiative that brings together entrepreneurial families, industrialists and entrepreneurs under the same philanthropic ideal: to contribute to the prosperity of the country by stimulating entrepreneurship.
+[**Pulse Foundation**](http://www.pulsefoundation.be/): A private initiative that brings together entrepreneurial families, industrialists and entrepreneurs under the same philanthropic ideal: to contribute to the prosperity of the country by stimulating entrepreneurship.
 
-Software in Brussels: A cluster that gathers more than 150 high-growth potential software companies, private and government support organizations. It provides a unique business-oriented platform where members can share knowledge and best practices.
+[**Software in Brussels**](http://www.softwareinbrussels.be/): A cluster that gathers more than 150 high-growth potential software companies, private and government support organizations. It provides a unique business-oriented platform where members can share knowledge and best practices.
 
-The Egg Brussels: A site spread out over 5000m² in the heart of Brussels, offering perfect modular accommodation where event organizers can give free rein to their creativity when organizing their events for 2 to 999 guests.
+[**The Egg Brussels**](http://www.eggbrussels.eu/): A site spread out over 5000m² in the heart of Brussels, offering perfect modular accommodation where event organizers can give free rein to their creativity when organizing their events for 2 to 999 guests.
 
-Vlaamse Bedrijvencentra: The group is established by the government and various companies to support entrepreneurs in their growth towards stability. The group provides not only offices or storage space but contacts and knowledge sharing.
+[**Vlaamse Bedrijvencentra**](http://www.bedrijvencentravlaanderen.be/): The group is established by the government and various companies to support entrepreneurs in their growth towards stability. The group provides not only offices or storage space but contacts and knowledge sharing.
 
-WSL: A Walloon incubator of engineering science. It is the first incubator to be recognised outside of the USA.
+[**WSL**](http://www.wsl.be/en): A Walloon incubator of engineering science. It is the first incubator to be recognised outside of the USA.
 
 
 Who’s who in the Belgian Startup Community (HAVE TO CHANGE THE LINK - I DO NOT OWN THE SLIDE)
