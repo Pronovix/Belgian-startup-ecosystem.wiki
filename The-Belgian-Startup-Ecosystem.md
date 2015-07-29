@@ -87,29 +87,29 @@ Starting your own business takes a lot of work and research. Thankfully there ar
 
 When you think about expanding, it could be wise to get in contact with a financial consultant.
 
-Participium: A specialist provider of corporate governance, finance and operational management. Participium helps you realize your company’s growth potential.
+[Participium](http://www.participium.eu/): A specialist provider of corporate governance, finance and operational management. Participium helps you realize your company’s growth potential.
 
 ## ICT consultants
 
 Do you have an idea that is ICT related? Or do you want to build a digital presence for promoting your company? There are a lot of companies available to help you out with any questions you might have.
 
-Combell: A hosting company offering tailored solutions for clients. It helps startups with an extensive, free and one year long hosting service.
+[Combell](http://www.combell.com/nl): A hosting company offering tailored solutions for clients. It helps startups with an extensive, free and one year long hosting service.
 
-Cronos: Provides hi-tech technological (both hardware and software) solutions for companies with ICT related claims. 
+[Cronos](http://www.cronos.be/): Provides hi-tech technological (both hardware and software) solutions for companies with ICT related claims. 
 
-Duval Union: A network of specialised marketing services agencies and marketing technology start-ups, helping companies and brands to be the disruptor in stead of the disrupted, by putting technology in the heart of marketing.
+[Duval Union](http://www.duvalunion.com/): A network of specialised marketing services agencies and marketing technology start-ups, helping companies and brands to be the disruptor in stead of the disrupted, by putting technology in the heart of marketing.
 
-ETIC Handvest.be: A code of etics that ICT vendors can join to. It guarantees a certain standard in the services and products that can even generate an economic boost. 
+[ETIC Handvest.be](http://www.etic.be/): A code of etics that ICT vendors can join to. It guarantees a certain standard in the services and products that can even generate an economic boost. 
  
-Little Miss Robot: A product design partner that turns the right products and services from idea into reality.
+[Little Miss Robot](http://www.littlemissrobot.com/): A product design partner that turns the right products and services from idea into reality.
 
-Microsoft: One of the world biggest ICT company. As such, it has a huge amount of experience in the field of technology.
+[Microsoft](http://www.microsoft.com/belux/lang/langswitch.aspx?fld=belux): One of the world biggest ICT company. As such, it has a huge amount of experience in the field of technology.
 
-Pronovix: A Belgian-Hungarian software development and consulting company providing help with idea validation, content strategy, community marketing and digital prototyping.. They are committed to startups and open source software communities.
+[Pronovix](http://pronovix.com/): A Belgian-Hungarian software development and consulting company providing help with idea validation, content strategy, community marketing and digital prototyping.. They are committed to startups and open source software communities.
 
-THINK with people: Cronos Group initiative that helps people build a real business from an innovative idea. Translating science and digital technology to business.
+[THINK with people](http://www.thinkwithpeople.be/): Cronos Group initiative that helps people build a real business from an innovative idea. Translating science and digital technology to business.
 
-Wijs BVBA: Digital agency that truly involves its customers in the working process. Wijs defines a digital strategy for the business that makes future directions clear.
+[Wijs BVBA](https://wijs.be/en): Digital agency that truly involves its customers in the working process. Wijs defines a digital strategy for the business that makes future directions clear.
 
 Strategy consultants
 
