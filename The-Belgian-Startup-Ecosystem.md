@@ -31,41 +31,41 @@ The following business networks have a combined knowledge about their field of e
 
 Thinking about starting your own company but don’t have the knowledge to do so? Or do you want to boost your entrepreneur skills? The following schools provide you with a thoroughly understanding of what it takes to become an entrepreneur.
 
-Solvay Entrepreneurs: The Solvay Entrepreneurs Business School is part of the Free University of Brussels. It focuses mainly on entrepreneurs, but their programmes are not simply about teaching, but about coaching, training and networking as well.
+[Solvay Entrepreneurs](http://www.solvayentrepreneurs.be/): The Solvay Entrepreneurs Business School is part of the Free University of Brussels. It focuses mainly on entrepreneurs, but their programmes are not simply about teaching, but about coaching, training and networking as well.
 
-Vlerick Business School: They offer accredited programmes for their applicants where theoretical and practical knowledge are mixed in one useful package.
+[Vlerick Business School](http://www.vlerick.com/en): They offer accredited programmes for their applicants where theoretical and practical knowledge are mixed in one useful package.
 
 ## Publications
 
 Interested in keeping up-to-date about new developments or companies? And reading about useful tips on how to improve your business?
 
-Hockey Stick Weekly: A weekly dose of inspiration for growing and scaling your technology business through a newsletter.
+[Hockey Stick Weekly](http://hockeystickweekly.com/): A weekly dose of inspiration for growing and scaling your technology business through a newsletter.
 
-Technologium: Keeping you up-to-date about any technological improvements or new products world wide.
+[Technologium](http://www.technologium.be/): Keeping you up-to-date about any technological improvements or new products world wide.
 
-Trends Top: An online platform for up-to-date company information, that helps you  find others and makes your company visible. It also provides many online tools for analysis and management.
+[Trends Top](http://trendstop.knack.be/en/home.aspx): An online platform for up-to-date company information, that helps you  find others and makes your company visible. It also provides many online tools for analysis and management.
 
 ## Co-working space
 
 Everything is much nicer when it can be shared with others. This also includes your working space! When you don’t need a full-time office of yourself (or if you just want to reduce costs), but you do wish to get out of the house to work in a quiet environment or network with other companies, co-working spaces is the ideal solution for you!
 
-Bar d’Office: A network of coworking spaces shattered all across the Flemish part of Belgium. Get inspired and work from one of the professional offices.
+[Bar d’Office](http://bardoffice.com/): A network of coworking spaces shattered all across the Flemish part of Belgium. Get inspired and work from one of the professional offices.
 
-Betacowork: The largest coworking space in Brussels. You can not only work in an inspiring environment which improves your productivity, but you also have the opportunity to grow your network.
+[Betacowork](http://www.betacowork.com/): The largest coworking space in Brussels. You can not only work in an inspiring environment which improves your productivity, but you also have the opportunity to grow your network.
 
-Co.Station: A post-accelerator providing admission to new markets for startups that already have an income and a working business model.
+[Co.Station](http://www.co-station.com/): A post-accelerator providing admission to new markets for startups that already have an income and a working business model.
 
-CoWorking: Coworking spaces in Ghent to boost productivity and stimulate inspiration and connections.
+[CoWorking](http://www.gentcoworking.be/): Coworking spaces in Ghent to boost productivity and stimulate inspiration and connections.
 
-EEBIC: Much more than a business center. Provides office space, co-working areas,... And works with an easy in, easy out principle, which gives you maximum flexibility for your business.
+[EEBIC](http://www.eebic.be/index.php?page=home): Much more than a business center. Provides office space, co-working areas,... And works with an easy in, easy out principle, which gives you maximum flexibility for your business.
 
-LikeBirds: Creative coworking space in Ghent, aiming at freelancers, creative people and entrepreneurs in search of inspiration.
+[LikeBirds](http://www.likebirds.be/): Creative coworking space in Ghent, aiming at freelancers, creative people and entrepreneurs in search of inspiration.
 
-Officenter: They provide office space/ meeting rooms where you can work in quiet or network with other companies.
+[Officenter](http://www.officenter.eu/nl//index): They provide office space/ meeting rooms where you can work in quiet or network with other companies.
 
-Parkoffice: Flexible coworking space and administrative support in Ghent & Kortrijk.
+[Parkoffice](http://www.parkoffice.be/): Flexible coworking space and administrative support in Ghent & Kortrijk.
 
-Silversquare: A business centre in Brussels that offers flexible services to companies such as registered addresses, virtual and fixed offices and fully equipped meeting rooms.
+[Silversquare](http://silversquare.eu/en/): A business centre in Brussels that offers flexible services to companies such as registered addresses, virtual and fixed offices and fully equipped meeting rooms.
 
 ## Consultants
 
