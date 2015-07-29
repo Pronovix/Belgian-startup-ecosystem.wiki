@@ -188,19 +188,19 @@ Ever heard the saying “you are the average of the 5 people you connect with th
 
 ## Incubators
 
-Businesss incubators provide entrepreneurs with the opportunity to turn their ideas into real companies. Most of them have a thorough programme where you can get coached, advised and helped with, by supporting you in different aspects of making your dream a reality.
+Business incubators provide entrepreneurs with the opportunity to turn their ideas into real companies. Most of them have a thorough programme where you can get coached, advised and helped with, by supporting you in different aspects of making your dream a reality.
 
-Brussels Life Science Incubator: Provides a dynamic environment to boost your innovations in the field of life sciences.
+[Brussels Life Science Incubator](http://www.blsincubator.com/en): Provides a dynamic environment to boost your innovations in the field of life sciences.
 
-Bryo: An initiative which aims at young persons between the age of 18 and 36 with an entrepreneurial mindset and high potential. They offer a 3 year support for participants who get selected.
+[Bryo](http://www.bryo.be/nl/home): An initiative which aims at young persons between the age of 18 and 36 with an entrepreneurial mindset and high potential. They offer a 3 year support for participants who get selected.
 
-Founder Institute: the world’s largest entrepreneur training & startup launch program.
+[Founder Institute](http://www.fi.co/): the world’s largest entrepreneur training & startup launch program.
 
-ICAB: Offers many services to help start a business, such as accommodation, infrastructure, entrepreneurial environment and variable strategic solutions.
+[ICAB](http://www.icabrussel.be/): Offers many services to help start a business, such as accommodation, infrastructure, entrepreneurial environment and variable strategic solutions.
 
-iCUBES: ICT incubator that provides full-service facility and inspiring business environment to startups. 
+[iCUBES](http://www.icubes.be/?setlang=en): ICT incubator that provides full-service facility and inspiring business environment to startups. 
 
-Idealabs: Ideas are important, but they are worthless without execution. Telenet Idealabs provides opportunity to turn ideas into real companies.
+[Idealabs](http://telenetkickstart.be/): Ideas are important, but they are worthless without execution. Telenet Idealabs provides opportunity to turn ideas into real companies.
 
 iMinds: IMinds’ incubation and entrepreneurship programs connect entrepreneurs and researchers, enabling them to join forces and achieve stronger market potential. It’s an independent institute founded by the Flemish government.
 
