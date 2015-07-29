@@ -7,25 +7,25 @@ You can find the individual organizations sorted by categories such as banks, co
 Good luck!
 the BootCircle team
 
-### Banks
+## Banks
 
 Without money the world doesn’t turn around. So what would a startup be without financial resources? The following banks have interesting products and services which can help you as a startup and as a person.
 
 [**BNP Paribas fortis**](https://www.bnpparibasfortis.be/portal/Start_BE_F.asp): The market leader in Belgium. BNP offers various packages and financial solutions to private clients and enterprises.
 
-[KBC Start it](http://www.startit.be/): A network of complex services for startups and startuppers. Beside financing, they can help you validate your idea, and they provide networking opportunities and mentoring as well.
+[**KBC Start it**](http://www.startit.be/): A network of complex services for startups and startuppers. Beside financing, they can help you validate your idea, and they provide networking opportunities and mentoring as well.
 
 ## Business networks
 
 The following business networks have a combined knowledge about their field of expertise. Might be worth to contact them if you’re thinking about starting a company in any of those fields. Getting in contact with them will get you contacts, field research and to-the-point answers to any of your questions.
 
-[Agoria](http://agoria.be/): The federation of the Belgian technology industry. It defends the interests of the companies doing business on this field. Their motto “No future without technology” is pretty good news if your startup is ICT related.
+[**Agoria**](http://agoria.be/): The federation of the Belgian technology industry. It defends the interests of the companies doing business on this field. Their motto “No future without technology” is pretty good news if your startup is ICT related.
 
-[Febelgra](http://www.febelgra.be/default.aspx?AspxAutoDetectCookieSupport=1): Together with VIGC they investigate the state of affairs of the web-to-print and graphical sector.
+[**Febelgra**](http://www.febelgra.be/default.aspx?AspxAutoDetectCookieSupport=1): Together with VIGC they investigate the state of affairs of the web-to-print and graphical sector.
 
-[Ghent Web Valley](http://www.ghentwebvalley.eu/): Puts together web service companies and passionate ICT’ers, but also other sectors to see what they can create together.
+[**Ghent Web Valley**](http://www.ghentwebvalley.eu/): Puts together web service companies and passionate ICT’ers, but also other sectors to see what they can create together.
 
-[IAB Europe](http://www.iabeurope.eu/): A Europe-wide network of digital businesses protecting and promoting the interests of Europe based online advertising, media, research and analytics industries. The network includes 27 countries from all over Europe.
+[**IAB Europe**](http://www.iabeurope.eu/): A Europe-wide network of digital businesses protecting and promoting the interests of Europe based online advertising, media, research and analytics industries. The network includes 27 countries from all over Europe.
 
 ## Business schools
 
