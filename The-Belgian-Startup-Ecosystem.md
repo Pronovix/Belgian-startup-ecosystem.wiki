@@ -111,23 +111,23 @@ Do you have an idea that is ICT related? Or do you want to build a digital prese
 
 [Wijs BVBA](https://wijs.be/en): Digital agency that truly involves its customers in the working process. Wijs defines a digital strategy for the business that makes future directions clear.
 
-Strategy consultants
+## Strategy consultants
 
 When you start your own company it’s important to have certain goals. How do you see your business in a few years? How to get there? Having a great strategic plan helps you a lot in reaching those goals. 
 
-Pimento Map: Has a methodology based on the research on tons of businesses. They will evaluate your business model based on their methodology in order to calculate the chances of success.
+[Pimento Map](http://www.pimentomap.com/en/): Has a methodology based on the research on tons of businesses. They will evaluate your business model based on their methodology in order to calculate the chances of success.
 
-WFMC: Supports companies to achieve their goals with business consulting, management, startup mentoring and consultancy on various fields.
+[WFMC](http://www.wfmc.be/): Supports companies to achieve their goals with business consulting, management, startup mentoring and consultancy on various fields.
 
 ## Student entrepreneurs
 
-Accio: An initiative of Arteveldehogeschool, to support students with an entrepreneurial vision. Accio helps students to get from idea to a valuable startup. Setting up a business takes time, so students get a personal coach assigned to help them keep track of things.
+[Accio](http://www.arteveldehogeschool.be/accio-ahs/statuut-student-ondernemer): An initiative of Arteveldehogeschool, to support students with an entrepreneurial vision. Accio helps students to get from idea to a valuable startup. Setting up a business takes time, so students get a personal coach assigned to help them keep track of things.
 
-Centrum voor Ondernemen: They advise, facilitate and coach HoGent student-entrepreneurs.
+[Centrum voor Ondernemen](http://centrum-voor-ondernemen.be/): They advise, facilitate and coach HoGent student-entrepreneurs.
 
-Durf Ondernemen: The centre of expertise for student entrepreneurship of UGent. They inform, help and advise student-entrepreneurs.
+[Durf Ondernemen](http://www.durfondernemen.be/): The centre of expertise for student entrepreneurship of UGent. They inform, help and advise student-entrepreneurs.
 
-Student Ghentrepreneur: A place where students, lectors and business partners come together to exchange ideas and knowledge about entrepreneurship, innovation and passion. Each year there’s a boot camp where students can join and get help to develop their idea to a potential startup.
+[Student Ghentrepreneur](http://www.studentghentrepreneur.be/content/test): A place where students, lectors and business partners come together to exchange ideas and knowledge about entrepreneurship, innovation and passion. Each year there’s a boot camp where students can join and get help to develop their idea to a potential startup.
 
 ## Management consultants
 
