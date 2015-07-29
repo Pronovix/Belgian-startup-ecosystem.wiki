@@ -5,7 +5,7 @@ A lot is happening in the Belgian Startup community, and if you are new to the s
 You can find the individual organizations sorted by categories such as banks, consultants, incubators etc. You can also find an embedded presentation with all the items from the list at the end of this post. No matter if you are new or if you are an experienced entrepreneur, the list should help you find out about additional organisations that can help you on your journey.
 
 Good luck!
-the BootCircle team
+_- the BootCircle team_
 
 ## Banks
 
