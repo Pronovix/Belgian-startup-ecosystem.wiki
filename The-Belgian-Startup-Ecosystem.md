@@ -202,27 +202,27 @@ Business incubators provide entrepreneurs with the opportunity to turn their ide
 
 [Idealabs](http://telenetkickstart.be/): Ideas are important, but they are worthless without execution. Telenet Idealabs provides opportunity to turn ideas into real companies.
 
-iMinds: IMinds’ incubation and entrepreneurship programs connect entrepreneurs and researchers, enabling them to join forces and achieve stronger market potential. It’s an independent institute founded by the Flemish government.
+[iMinds](http://www.iminds.be/en/start-and-grow-your-business): IMinds’ incubation and entrepreneurship programs connect entrepreneurs and researchers, enabling them to join forces and achieve stronger market potential. It’s an independent institute founded by the Flemish government.
 
-Incubaid: A technology incubator that helps its members grow into successful companies.
+[Incubaid](http://www.incubaid.com/): A technology incubator that helps its members grow into successful companies.
 
-inQube: European female digital incubator located in Brussels as an initiative of the Digital Leadership Institute.
+[inQube](http://www.inqube.eu/): European female digital incubator located in Brussels as an initiative of the Digital Leadership Institute.
 
-LeanSquare: A Walloon incubator programme. They provide a startup ecosystem which will boost your idea/ start-up.
+[LeanSquare](http://www.leansquare.be/): A Walloon incubator programme. They provide a startup ecosystem which will boost your idea/ start-up.
 
-Microsoft Innovation Center Flanders: A non-profit organization that aims to encourage the development of Walloon companies in the IT sector.
+[Microsoft Innovation Center Flanders](http://www.mic-belgique.be/): A non-profit organization that aims to encourage the development of Walloon companies in the IT sector.
 
-NEST’up: First TechStars-style startup incubator in Belgium.
+[NEST’up](http://www.nestup.be/): First TechStars-style startup incubator in Belgium.
 
-Startathlon: An incubator programme from technology company Sirris. Aimed at boosting your SaaS startup company.
+[Startathlon](http://www.startathlon.com/): An incubator programme from technology company Sirris. Aimed at boosting your SaaS startup company.
 
-Starter coaching: An incubator for entrepreneurial talents. Offering an intense 6 month program with personal one-on-one coaching.
+[Starter coaching](http://www.startercoaching.com/#program): An incubator for entrepreneurial talents. Offering an intense 6 month program with personal one-on-one coaching.
 
-The Faktory: Private tech startup accelerator and seed investment fund.
+[The Faktory](http://www.thefaktory.com/): Private tech startup accelerator and seed investment fund.
 
-Unizo: See description above.
+[Unizo](http://www.unizo.be/): See description above.
 
-WSL: A Walloon incubator for engineering sciences. More than just an incubator, a community of entrepreneurs.
+[WSL](http://www.wsl.be/en): A Walloon incubator for engineering sciences. More than just an incubator, a community of entrepreneurs.
 
 ## Innovation partners
 
