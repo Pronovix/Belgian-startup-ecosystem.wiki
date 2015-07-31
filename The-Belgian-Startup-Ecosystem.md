@@ -1,12 +1,10 @@
 # The Belgian Startup Ecosystem
 
-A lot is happening in the Belgian Startup community, and if you are new to the scene it can be hard to figure out where to start. When talking with entrepreneurs we learned that most people only know about some part of the network. That is why we’ve compiled this report with a list of organisations that are part of the startup ecosystem in Belgium with a short description of the role they play in the community.  By its nature it’s impossible to make a list that will be 100% complete, but it should at least give you a good start. If you see an organisation that is missing, get in touch and we’ll add them.
+The Belgian startup community is an extensive network of different players . Our goal is to create a list that helps people explore this continuously evolving ecosystem. With your contribution, it will be a great starting point to new startuppers and a handy who-is-who for experienced entrepreneurs. Feel free to edit the list and add new items to provide real insight and valuable information for the community.
 
-You can find the individual organizations sorted by categories such as banks, consultants, incubators etc. You can also find an embedded presentation with all the items from the list at the end of this post. No matter if you are new or if you are an experienced entrepreneur, the list should help you find out about additional organisations that can help you on your journey.
+Thank you for your collaboration.
 
-Good luck!
-
-_- the BootCircle team_
+- _The BootCircle Team_
 
 ## Banks
 
