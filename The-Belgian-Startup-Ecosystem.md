@@ -303,7 +303,7 @@ Do you need a helping hand with managing things? Don’t hesitate to get in touc
 
 [**WSL**](http://www.wsl.be/en): A Walloon incubator of engineering science. It is the first incubator to be recognised outside of the USA.
 
-
+## Slides
 [**Who's who in the Belgian Startup Community**](https://docs.google.com/presentation/d/1m33SAP9KzrDXOxPjp4mmbL2mMJJRdedZdLa_M_r8VJU/edit?usp=sharing)
 
 The list is constantly growing, so if you could extend it with other members of the ecosystem, please, don’t hesitate to send us your suggestion via email (steve at pronovix.com) and we will add the players you recommended to the post and the slides.
