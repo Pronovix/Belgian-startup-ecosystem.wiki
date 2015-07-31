@@ -3,7 +3,8 @@
 The Belgian startup community is an extensive network of different players . Our goal is to create a list that helps people explore this continuously evolving ecosystem. With your contribution, it will be a great starting point to new startuppers and a handy who-is-who for experienced entrepreneurs. Feel free to edit the list and add new items to provide real insight and valuable information for the community.
 
 Thank you for your collaboration.
--- _The BootCircle Team_
+
+_The BootCircle Team_
 
 ## Banks
 
