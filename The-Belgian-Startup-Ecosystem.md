@@ -1,6 +1,6 @@
 # Introduction
 
-The Belgian startup community is an extensive network of different players . Our goal is to create a list that helps people explore this continuously evolving ecosystem. With your contribution, it will be a great starting point to new startuppers and a handy who-is-who for experienced entrepreneurs. Feel free to edit the list and add new items to provide real insight and valuable information for the community.
+The Belgian startup community is an extensive network of different players . Our goal is to create a list that helps people explore this continuously evolving ecosystem. With your contribution, it will be a great starting point to new startuppers and a handy who-is-who for experienced entrepreneurs. Feel free to [edit](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem/_edit) the list and add new items to provide real insight and valuable information for the community.
 
 If there's sufficient interest, we would also be happy to print this report as a brochure. If your organization is able to help with that, please get in touch with us via email (steve at pronovix.com).
 
