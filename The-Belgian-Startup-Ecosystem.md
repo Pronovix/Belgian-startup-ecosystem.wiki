@@ -47,6 +47,8 @@ Keeping up-to-date about new developments or companies is very important. Here a
 
 [**Hockey Stick Weekly**](http://hockeystickweekly.com/): A weekly dose of inspiration for growing and scaling your technology business through a newsletter.
 
+[**Smart Business**](http://www.smartbiz.be/): How to make use of the latest IT developments to make your business more efficient.
+
 [**Technologium**](http://www.technologium.be/): Keeping you up-to-date about any technological improvements or new products world wide.
 
 [**Trends Top**](http://trendstop.knack.be/en/home.aspx): An online platform for up-to-date company information, that helps you  find others and makes your company visible. It also provides many online tools for analysis and management.
@@ -88,6 +90,8 @@ Managing your own business takes a lot of work and research. Thankfully there ar
 [**HP**](http://www.hp.com/country/us/en/uc/welcome.html): Well-known multinational information technology corporation. HP consultants help to solve the most pressing technology challenges which could emerge in a company.
 
 [**Porta Creatio**](http://www.portacreatio.be/): Porta Creatio provides a business boost through professional and individual counseling by experienced entrepreneurs. The company also offers a 9-month coaching plan and various inspiration events.
+
+[**Starterslabo**](http://www.starterslabo.be/projecten/): Starterslabo provides interactive workshops which will teach you how to set up your business plan and will give you advice on the feasibility of it.
 
 ## Financial consultants
 
@@ -139,7 +143,9 @@ Taking care of your business and getting your degree can be tough. Luckily there
 
 ## Management consultants
 
-Handling a business takes a of of time. Don’t get burned out and ask for professional help. A lot of great companies are willing to give you a hand with managing your administrative, HR or management tasks. 
+Handling a business takes a lot of time. Don’t get burned out and ask for professional help. A lot of great companies are willing to give you a hand with managing your administrative, HR or management tasks. 
+
+[**Acerta**](http://www.ikwilstarten.be/): A website which will provide you with information on anything you need to know when you decide to start your own company.
 
 [**ADMB**](https://www.admb.be/nl): Active on the social administration and HR area.
 
@@ -237,6 +243,8 @@ Businesss incubators provide entrepreneurs with the opportunity to turn their id
 To make sure your company keeps growing and doesn’t get out-dated, you need to innovate. In order to keep up-to-date about recent developments in your field of expertise, the following initiatives can help you out. They can also offer you a motivating community where you can exchange knowledge and ideas.
  
 [**CETIC**](https://www.cetic.be/): A research centre in the ICT field to support economic development by transferring the results of the latest research about ICT to companies.
+
+[**CityMiX**](http://www.citymix.be/): CityMiX is a project of MiX, the iMinds Media Innovation Center. Each month they visit a different city to infiltrate in the local media scene to start a debate on innovation.
 
 [**Corda Campus**](http://www.cordacampus.com/en): A motivating business community for innovative businesses and startups. CC is the place to be for fruitful partnerships and a fascinating exchange of knowledge and ideas.
 
