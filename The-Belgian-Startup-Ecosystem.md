@@ -15,7 +15,7 @@ _The BootCircle Team_
 
 ## Banks
 
-Without money the world doesn’t turn around. So what would a startup be without financial resources? The following banks have interesting products and services which can help you as a startup and as a person.
+The following banks provide financial information, but besides that they also help you with validating your business plan. They can give you insights and concrete pointers on how to improve your business.
 
 [**BNP Paribas fortis**](https://www.bnpparibasfortis.be/portal/Start_BE_F.asp): The market leader in Belgium. BNP offers various packages and financial solutions to private clients and enterprises.
 
@@ -23,7 +23,7 @@ Without money the world doesn’t turn around. So what would a startup be withou
 
 ## Business networks
 
-The following business networks have a combined knowledge about their field of expertise. Might be worth to contact them if you’re thinking about starting a company in any of those fields. Getting in contact with them will get you contacts, field research and to-the-point answers to any of your questions.
+The following business networks have a combined knowledge about their field of expertise. Getting in touch with them will get you contacts, field research and to-the-point answers to any of your questions.
 
 [**Agoria**](http://agoria.be/): The federation of the Belgian technology industry. It defends the interests of the companies doing business on this field. Their motto “No future without technology” is pretty good news if your startup is ICT related.
 
@@ -35,7 +35,7 @@ The following business networks have a combined knowledge about their field of e
 
 ## Business schools
 
-Thinking about starting your own company but don’t have the knowledge to do so? Or do you want to boost your entrepreneur skills? The following schools provide you with a thoroughly understanding of what it takes to become an entrepreneur.
+Need to polish some entrepreneurial skills? Or do you want to learn more about marketing, business models, financing etc.? The following schools provide you with useful courses to expand your skill set.
 
 [**Solvay Entrepreneurs**](http://www.solvayentrepreneurs.be/): The Solvay Entrepreneurs Business School is part of the Free University of Brussels. It focuses mainly on entrepreneurs, but their programmes are not simply about teaching, but about coaching, training and networking as well.
 
@@ -43,7 +43,7 @@ Thinking about starting your own company but don’t have the knowledge to do so
 
 ## Publications
 
-Interested in keeping up-to-date about new developments or companies? And reading about useful tips on how to improve your business?
+Keeping up-to-date about new developments or companies is very important. Here are some links which provides you with the latest news about a certain topic or field of expertise.
 
 [**Hockey Stick Weekly**](http://hockeystickweekly.com/): A weekly dose of inspiration for growing and scaling your technology business through a newsletter.
 
@@ -75,7 +75,7 @@ Everything is much nicer when it can be shared with others. This also includes y
 
 ## Consultants
 
-Starting your own business takes a lot of work and research. Thankfully there are a lot of companies out there who love to share their knowledge with you. You can find help of consultants in almost any area of expertise.
+Managing your own business takes a lot of work and research. Thankfully there are a lot of companies who love to share their knowledge with you. You can find help of consultants in almost any area of expertise.
 
 [**Accenture**](https://www.accenture.com/us-en): One of the world’s largest organizations offers management consulting and technical services. Accenture has four growth platforms for developing knowledge capital and first class capabilities. 
 
@@ -91,7 +91,7 @@ Starting your own business takes a lot of work and research. Thankfully there ar
 
 ## Financial consultants
 
-When you think about expanding, it could be wise to get in contact with a financial consultant.
+When you think about expanding, it could be wise to get in contact with a financial consultant to plan your next move.
 
 [**Participium**](http://www.participium.eu/): A specialist provider of corporate governance, finance and operational management. Participium helps you realize your company’s growth potential.
 
@@ -119,13 +119,15 @@ Do you have an idea that is ICT related? Or do you want to build a digital prese
 
 ## Strategy consultants
 
-When you start your own company it’s important to have certain goals. How do you see your business in a few years? How to get there? Having a great strategic plan helps you a lot in reaching those goals. 
+How do you see your business in a few years? How to get there? Having a great strategic plan helps you to reach your company goals. Get in touch with a strategy consultant if you need some assistance in putting together a strategy plan.
 
 [**Pimento Map**](http://www.pimentomap.com/en/): Has a methodology based on the research on tons of businesses. They will evaluate your business model based on their methodology in order to calculate the chances of success.
 
 [**WFMC**](http://www.wfmc.be/): Supports companies to achieve their goals with business consulting, management, startup mentoring and consultancy on various fields.
 
 ## Student entrepreneurs
+
+Taking care of your business and getting your degree can be tough. Luckily there are some initiatives that work together with your high school/ university who can give you guidance and help to find the perfect combination for managing school with your company.
 
 [**Accio**](http://www.arteveldehogeschool.be/accio-ahs/statuut-student-ondernemer): An initiative of Arteveldehogeschool, to support students with an entrepreneurial vision. Accio helps students to get from idea to a valuable startup. Setting up a business takes time, so students get a personal coach assigned to help them keep track of things.
 
@@ -137,7 +139,7 @@ When you start your own company it’s important to have certain goals. How do y
 
 ## Management consultants
 
-Handling a business takes a of of time. Don’t get burned out and ask for professional help. A lot of great companies are willing to give you a hand with managing some of your administrative, HR or management tasks. 
+Handling a business takes a of of time. Don’t get burned out and ask for professional help. A lot of great companies are willing to give you a hand with managing your administrative, HR or management tasks. 
 
 [**ADMB**](https://www.admb.be/nl): Active on the social administration and HR area.
 
@@ -157,7 +159,7 @@ Handling a business takes a of of time. Don’t get burned out and ask for profe
 
 ## Crowdfunding
 
-Share your idea with potential investors on one of the following websites to receive the needed funds to further develop your idea. Donations are a great help to support creativity and entrepreneurship. Investors through crowdfunding campaigns invest in ideas they like and which they find it’s worth to invest in, so it can also be a great indicator of the possible success your idea will have.
+Share your idea with potential investors on one of the following websites to receive the needed funds to further develop your business. Or meet potential business partners to take your company to the next level.
 
 [**angel.me**](https://www.angel.me/): A crowdfunding platform that connects the entrepreneurs and investors (“Angels”) to share innovative projects and to realize great ideas.
 
@@ -172,7 +174,7 @@ Share your idea with potential investors on one of the following websites to rec
 
 ## Founder networking
 
-Ever heard the saying “you are the average of the 5 people you connect with the most”? If you’re confident on reaching your startup goals, make sure you are surrounded with people that lift you higher. Investing in great business relations is one of the most important things in the startup scene. Reaching out to fellow startup/ business owners is a great way to get inspired and feel connected.
+Ever heard the saying “you are the average of the 5 people you connect with the most”? If you’re confident on reaching your startup goals, make sure you are surrounded with people that lift you higher. Investing in great business relations is one of the most important things in the business scene. Reaching out to fellow startup/ business owners is a great way to get inspired and feel connected to like-minded people.
 
 [**Aerey**](http://www.aerey.be/): Community for and by entrepreneurs. Makes strong connections among businesses and supports the community.
 
@@ -194,7 +196,7 @@ Ever heard the saying “you are the average of the 5 people you connect with th
 
 ## Incubators
 
-Business incubators provide entrepreneurs with the opportunity to turn their ideas into real companies. Most of them have a thorough programme where you can get coached, advised and helped with, by supporting you in different aspects of making your dream a reality.
+Businesss incubators provide entrepreneurs with the opportunity to turn their ideas into real companies. Or even if you already have a company, they can be a huge help for further developing it. Most of them have a thorough programme where you can get coached, advised and helped with, by supporting you in different aspects of making your company sustainable.
 
 [**Brussels Life Science Incubator**](http://www.blsincubator.com/en): Provides a dynamic environment to boost your innovations in the field of life sciences.
 
@@ -232,8 +234,8 @@ Business incubators provide entrepreneurs with the opportunity to turn their ide
 
 ## Innovation partners
 
-To make sure your company keeps on growing and doesn’t get out-dated. You need to innovate. In order to keep up-to-date about recent developments in your field of expertise, the following initiatives can help you out. 
-
+To make sure your company keeps growing and doesn’t get out-dated, you need to innovate. In order to keep up-to-date about recent developments in your field of expertise, the following initiatives can help you out. They can also offer you a motivating community where you can exchange knowledge and ideas.
+ 
 [**CETIC**](https://www.cetic.be/): A research centre in the ICT field to support economic development by transferring the results of the latest research about ICT to companies.
 
 [**Corda Campus**](http://www.cordacampus.com/en): A motivating business community for innovative businesses and startups. CC is the place to be for fruitful partnerships and a fascinating exchange of knowledge and ideas.
@@ -246,11 +248,13 @@ To make sure your company keeps on growing and doesn’t get out-dated. You need
 
 ## International
 
+Do you have international ambitions? Take a look at the following initiatives to get visibility abroad.
+
 [**Webmission**](http://webmission.be/): A group of Belgian web, tech and mobile entrepreneurs that travel abroad to promote their companies and to networking. Their mission is to increase the companies’ visibility.
 
 ## Investors
 
-In comparison with crowdfunding, these kind of investors usually provide you with the total amount you need for your business. While with crowdfunding it’s mostly various people each investing a small amount of money towards your company. Keep in mind that the Return On Investment is an important deal breaker to convince someone to invest in your company. 
+If you're in need of financial resources to further develop your company, it could be wise to look for an investor. Keep in mind that they allocate capital with the expactation of a future financial return.
 
 [**Business Angels Netwerk Vlaanderen**](http://www.ban.be/Home/1731/BanVlaanderen): BAN Vlaanderen is a network of entrepreneurs who want to invest in startups and other prosperous companies.
 
@@ -264,7 +268,7 @@ In comparison with crowdfunding, these kind of investors usually provide you wit
 
 ## Network of Networks
 
-Join in on any of the following networks aimed at helping out fellow entrepreneurs. 
+Join in on any of the following networks aimed at helping out fellow entrepreneurs. Get inspired or get helpful feedback on your visions. These networks are also a great place to get in touch with potential partners. 
 
 [**Betagroup**](http://betagroup.be/): The largest tech community of Belgium. Each month you can present your idea and get instant feedback of this large community.
 
@@ -274,7 +278,7 @@ Join in on any of the following networks aimed at helping out fellow entrepreneu
 
 ## Support
 
-Do you need a helping hand with managing things? Don’t hesitate to get in touch with following organisations, they are here to help! 
+Do you need a helping hand? Don’t hesitate to get in touch with following organisations, they are here to help! 
 
 [**1819**](http://www.1819.be/fr): A telephone information service where startuppers or managers of existing companies can ask practical questions about starting or running a business.
 
