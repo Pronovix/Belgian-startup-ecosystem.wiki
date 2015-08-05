@@ -149,7 +149,7 @@ Handling a business takes a lot of time. Don’t get burned out and ask for prof
 
 [**Alumnos**](http://www.alumnos.be/): Provides internal coaching and training for companies to increase or maintain an optimal quality level.
 
-[**Forte**](http://www.forte.eu/en/forte/): Gives management advice for companies in the IT sector. Forte focuses on medium-large and large companies.
+[**Forte**](http://www.forte.eu/): Gives management advice for companies in the IT sector. Forte focuses on medium-large and large companies.
 
 [**SD Worx**](http://www.sdworx.be/nl-be): Offers a complete service in the HR, payroll, fiscal and social department.
 
