@@ -107,9 +107,7 @@ Do you have an idea that is ICT related? Or do you want to build a digital prese
 
 [**Cronos**](http://www.cronos.be/): Provides hi-tech technological (both hardware and software) solutions for companies with ICT related claims. 
 
-[**Duval Union**](http://www.duvalunion.com/): A network of specialised marketing services agencies and marketing technology start-ups, helping companies and brands to be the disruptor in stead of the disrupted, by putting technology in the heart of marketing.
-
-[**ETIC Handvest.be**](http://www.etic.be/): A code of etics that ICT vendors can join to. It guarantees a certain standard in the services and products that can even generate an economic boost. 
+[**Duval Union**](http://www.duvalunion.com/): A network of specialised marketing services agencies and marketing technology start-ups, helping companies and brands to be the disruptor in stead of the disrupted, by putting technology in the heart of marketing. 
  
 [**Little Miss Robot**](http://www.littlemissrobot.com/): A product design partner that turns the right products and services from idea into reality.
 
