@@ -292,9 +292,15 @@ Do you need a helping hand? Don’t hesitate to get in touch with following orga
 
 [**Agentschap Ondernemen**](http://www.agentschapondernemen.be/): Helps startuppers set up a business in Flanders by providing the information they are looking for on various fields of business.
 
+[**City Ghent**](https://stad.gent/werken-ondernemen/ondernemen): They provide help in any field of expertise to entrepreneurs.
+
 [**City Antwerp**](https://www.antwerpen.be/nl/home): Supports entrepreneurs who want to start their own business. The city also gives customized advice for the customers.
 
 [**Flanders Investment & Trade**](http://www.flandersinvestmentandtrade.com/language_selection?destination=site/landing.nsf/EN): Promotes international enterprise in Flanders. They assist, support and stimulate companies in international business. Flanders Investment & Trade offers tailored advice and guidance.
+
+[**SOS Idee**](http://www.sosidee.be/): An initiative of Flanders DC. SOS Idee offers free services to anyone with an idea.
+
+[**Flanders DC**](http://www.flandersdc.be/nl): Flanders DC is the Flemish organisation for entrepreneurial creativity.
 
 [**Green Bridge**](http://www.greenbridge.be/): A sustainable breeding ground for technical businesses, initiated by the University of Ghent.
 
