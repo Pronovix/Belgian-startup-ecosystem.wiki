@@ -1,3 +1,5 @@
+### Table of Contents
+
 [1. Introduction](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#introduction)     
 [2. The Belgian Startup Ecosystem](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#the-belgian-startup-ecosystem)    
 [3. Banks](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#banks)    
