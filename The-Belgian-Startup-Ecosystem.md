@@ -292,6 +292,8 @@ Do you need a helping hand? Don’t hesitate to get in touch with following orga
 
 [**Agentschap Ondernemen**](http://www.agentschapondernemen.be/): Helps startuppers set up a business in Flanders by providing the information they are looking for on various fields of business.
 
+[**Bridee**](https://www.bridee.org/): Bridging design, entrepreneurs & education. Co-creation platform which brings together design & business students with creative business owners.
+
 [**City Ghent**](https://stad.gent/werken-ondernemen/ondernemen): They provide help in any field of expertise to entrepreneurs.
 
 [**City Antwerp**](https://www.antwerpen.be/nl/home): Supports entrepreneurs who want to start their own business. The city also gives customized advice for the customers.
