@@ -12,13 +12,13 @@
 [10. ICT consultants](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#ict-consultants)    
 [11. Strategy consultants](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#strategy-consultants)    
 [12. Student entrepreneurs](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#student-entrepreneurs)     
-13. Management consultants
-14. Crowdfunding
-15. Founder networking
-16. Incubators
-17. Innovation partners
-18. International
-19. Investors
-20. Network of networks
-21. Support
-22. Slides
+[13. Management consultants](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#management-consultants)    
+[14. Crowdfunding](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#crowdfunding)    
+[15. Founder networking](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#founder-networking)    
+[16. Incubators](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#incubators)    
+[17. Innovation partners](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#innovation-partners)    
+[18. International](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#international)    
+[19. Investors](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#investors)    
+[20. Network of networks](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#network-of-networks)    
+[21. Support](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#support)    
+[22. Slides](https://github.com/Pronovix/Belgian-startup-ecosystem/wiki/The-Belgian-Startup-Ecosystem#slides)    
