@@ -260,7 +260,7 @@ Do you have international ambitions? Take a look at the following initiatives to
 
 ## Investors
 
-If you're in need of financial resources to further develop your company, it could be wise to look for an investor. Keep in mind that they allocate capital with the expactation of a future financial return.
+If you're in need of financial resources to further develop your company, it could be wise to look for an investor. Keep in mind that they allocate capital with the expectation of a future financial return.
 
 [**Business Angels Netwerk Vlaanderen**](http://www.ban.be/Home/1731/BanVlaanderen): BAN Vlaanderen is a network of entrepreneurs who want to invest in startups and other prosperous companies.
 
@@ -271,6 +271,8 @@ If you're in need of financial resources to further develop your company, it cou
 [**Qunova**](http://www.qunova.eu/): Aims to initiate, develop, deliver and manage projects and businesses in innovative ways by bringing together creative people with significant experience in different areas.
 
 [**Smartfin Capital**](http://smartfincapital.com/): European private equity fund investing in smart technologies aimed at the financial technological market.
+
+[**Volta Ventures**](http://volta.ventures/): Volta Ventures is a Benelux venture capital fund. Volta Ventures invests in early-stage software companies in order to grow them internationally.
 
 ## Network of Networks
 
