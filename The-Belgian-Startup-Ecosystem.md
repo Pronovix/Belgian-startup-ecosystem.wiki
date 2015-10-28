@@ -272,7 +272,7 @@ If you're in need of financial resources to further develop your company, it cou
 
 [**Smartfin Capital**](http://smartfincapital.com/): European private equity fund investing in smart technologies aimed at the financial technological market.
 
-[**Volta Ventures**](http://volta.ventures/): Volta Ventures is a Benelux venture capital fund. Volta Ventures invests in early-stage software companies in order to grow them internationally.
+[**Volta Ventures**](http://volta.ventures/): Seed & early stage venture capital and coaching for internet & software companies in the Benelux.
 
 ## Network of Networks
 
