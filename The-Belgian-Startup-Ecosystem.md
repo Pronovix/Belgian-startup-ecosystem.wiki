@@ -232,6 +232,8 @@ Businesss incubators provide entrepreneurs with the opportunity to turn their id
 
 [**The Faktory**](http://www.thefaktory.com/): Private tech startup accelerator and seed investment fund.
 
+[**Ubiz**](https://www.ubiz.io/): Private tech startup Accelerator dedicated to organic growth through business development. Targets startups having already some proven traction. Focus on European and African markets. Thematic tracks.
+
 [**Unizo**](http://www.unizo.be/): See description above.
 
 [**WSL**](http://www.wsl.be/en): A Walloon incubator for engineering sciences. More than just an incubator, a community of entrepreneurs.
